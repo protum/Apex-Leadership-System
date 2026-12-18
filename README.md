@@ -17,8 +17,8 @@ An innovative leadership development application that combines world-class leade
   - Task tracking (To Do, In Progress, Done)
   - AI-powered brainstorming questions
 
-- **CEO Self-Assessment** - Leadership competency evaluation
-  - 4 key behaviors assessment
+- **CEO Self-Assessment** - Leadership competency evaluation based on *The CEO Next Door*
+  - 4 key behaviors assessment (Decisiveness, Reliability, Bold Adaptation, Engaging for Impact)
   - AI-powered feedback and coaching
 
 - **Financials Hub** - Financial health analysis based on "Simple Numbers" principles
@@ -43,7 +43,7 @@ An innovative leadership development application that combines world-class leade
 
 - **Frontend**: React 19.1.1 + TypeScript 5.8.2
 - **Build Tool**: Vite 6.2.0
-- **AI Integration**: Google Gemini 2.5-flash
+- **AI Integration**: Google Gemini (`@google/genai`)
 - **Validation**: Zod for runtime type checking
 - **Testing**: Vitest + React Testing Library
 - **Linting**: ESLint + Prettier
@@ -59,7 +59,7 @@ An innovative leadership development application that combines world-class leade
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/protum/apex-leadership-system.git
 cd apex-leadership-system
 ```
 
@@ -278,13 +278,14 @@ Follow conventional commits:
 
 [License information to be added]
 
-## Acknowledgments
+## Framework References & Acknowledgments
 
 Based on the leadership principles from:
 
-- "Who: The A Method for Hiring" by Geoff Smart
-- "Simple Numbers, Straight Talk, Big Profits!" by Gregory Crabtree
-- "Power Score" methodology
+- **"Who: The A Method for Hiring"** by Geoff Smart & Randy Street
+- **"Power Score"** by Geoff Smart & Randy Street
+- **"The CEO Next Door"** by Elena L. Botelho & Kim R. Powell
+- **"Simple Numbers, Straight Talk, Big Profits!"** by Gregory Crabtree
 
 ## Support
 
